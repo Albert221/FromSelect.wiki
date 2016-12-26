@@ -4,7 +4,7 @@ This document is here to determine which of PMA's features we want to have and t
 |---------|------------|------------|
 | PHP support | 5.5+ | 5.6+ |
 | MySQL support | 5.5+ | 5.5+ |
-| License | GPL | Decision needed |
+| License | GPL | MIT |
 | Bookmarks | Yes | Decision needed |
 | Central columns | Yes | Decision needed |
 | Database Designer (GUI for relations) | Yes | Decision needed |
