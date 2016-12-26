@@ -12,12 +12,12 @@ This document is here to determine which of PMA's features we want to have and t
 | Data import |  Yes (SQL, CSV) | Decision needed |
 | Generating PDF database graph | Yes | Decision needed |
 | MySQL users management | Yes | Decision needed |
-| Multilangual | Yes (78) | In progress |
+| Multilangual | Yes (78) | In progress [#3](/Albert221/FromSelect/issues/3) |
 | Multiple servers support | Yes | Decision needed |
 | Queries as PHP code | Yes | No |
 | Searching data | Yes | Decision needed |
 | Server monitoring utility | Yes | Decision needed |
-| SQL Console | Yes | In progress #1 |
+| SQL Console | Yes | In progress [#1](/Albert221/FromSelect/issues/1) |
 | Stored Queries | Yes | Decision needed |
 | Theme support | Yes | Decision needed |
 
