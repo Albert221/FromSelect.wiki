@@ -9,7 +9,7 @@ This document is here to determine which of PMA's features we want to have and t
 | Central columns | Yes | Decision needed |
 | Database Designer (GUI for relations) | Yes | Decision needed |
 | Data export |  Yes | Decision needed |
-| Data import |  Yes (SQL, CSV) | Decision needed |
+| Data import |  Yes (SQL, CSV) | Yes [#8](/Albert221/FromSelect/issues/8) |
 | Generating PDF database graph | Yes | Decision needed |
 | MySQL users management | Yes | Decision needed |
 | Multilangual | Yes (78) | In progress [#3](/Albert221/FromSelect/issues/3) |
