@@ -6,7 +6,7 @@ This document is here to determine which of PMA's features we want to have and t
 | MySQL support | 5.5+ | 5.5+ |
 | License | GPL | MIT |
 | Bookmarks | Yes | Decision needed |
-| Central columns | Yes | Decision needed |
+| Central columns | Yes | [Presets](/Albert221/FromSelect/wiki/table-&-column-presets) |
 | Database Designer (GUI for relations) | Yes | Decision needed |
 | Data export |  Yes | Decision needed |
 | Data import |  Yes (SQL, CSV) | Yes [#8](/Albert221/FromSelect/issues/8) |
